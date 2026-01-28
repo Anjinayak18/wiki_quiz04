@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wikipedia Quiz Generator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>Wikipedia Quiz Generator</h1>
+
+<div class="tabs">
+<button onclick="switchTab('generate')">Generate Quiz</button>
+<button onclick="switchTab('history')">Past Quizzes</button>
+</div>
+
+<div id="content"></div>
+
+<div id="modal" class="modal hidden">
+<div class="modal-content">
+<span class="close" onclick="closeModal()">&times;</span>
+<div id="modal-body"></div>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
